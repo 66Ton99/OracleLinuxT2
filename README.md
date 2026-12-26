@@ -24,7 +24,7 @@ have not been validated by this project.
 
 | Component | Current state |
 | --- | --- |
-| Built-in keyboard | T2 BCE input modules are included. Keyboard input has been confirmed on the target machine, including the early boot use case. |
+| Built-in keyboard | T2 BCE input modules are included. Keyboard input has been confirmed on the target machine. The bundle also documents the early-initramfs path needed for an encrypted disk prompt. |
 | Touch Bar display and backlight | The `appletbdrm` and T2 Touch Bar modules are included. Sources compile against the listed kernels. Touch Bar gestures are not provided. |
 | Wi-Fi | Uses the in-kernel `brcmfmac` driver and Apple BCM4364 firmware. The firmware extraction helper is included; firmware blobs are not stored in these repositories. Wi-Fi was confirmed working after firmware installation. |
 | J152F trackpad | The working test path reads USB interface 02, endpoint `0x83`, and emits pointer and physical click events. A live test recorded 664 pointer-motion events and 16 button events. Multitouch gestures are not implemented. |
@@ -47,7 +47,7 @@ run on the machine; persistent boot behavior therefore still needs validation.
 | --- | --- | --- |
 | [`components/KaiT2en-Fedora`](https://github.com/66Ton99/KaiT2en-Fedora/tree/codex/bcm4364-rom-ble-fix) | T2 BCE input, Touch Bar HID, and related T2 module sources | `codex/bcm4364-rom-ble-fix` at `d7d82f27b34e9a019c9db26d22473d492c909d6b` |
 | [`components/appletbdrm`](https://github.com/66Ton99/appletbdrm) | Touch Bar DRM display module | `master` at `10ce156d5016954b87f66ab1a18331f72bdc6c08` |
-| [`components/t2-experimental-drivers`](https://github.com/66Ton99/t2-experimental-drivers/tree/codex/oraclelinux-t2) | Oracle Linux build and install integration, firmware helper, and J152F endpoint `0x83` module | `codex/oraclelinux-t2` at `1874350` |
+| [`components/t2-experimental-drivers`](https://github.com/66Ton99/t2-experimental-drivers/tree/codex/oraclelinux-t2) | Oracle Linux build and install integration, firmware helper, and J152F endpoint `0x83` module | `codex/oraclelinux-t2` at `18743509ae30d615a7f43cdfd8b1e9ef579e7e65` |
 
 The source forks retain their own commit history. The Oracle Linux integration
 repository records the work in separate commits for the initial bundle,
