@@ -1,0 +1,12 @@
+[submodule "components/KaiT2en-Fedora"]
+	path = components/KaiT2en-Fedora
+	url = https://github.com/66Ton99/KaiT2en-Fedora.git
+	branch = codex/bcm4364-rom-ble-fix
+[submodule "components/appletbdrm"]
+	path = components/appletbdrm
+	url = https://github.com/66Ton99/appletbdrm.git
+	branch = master
+[submodule "components/t2-experimental-drivers"]
+	path = components/t2-experimental-drivers
+	url = https://github.com/66Ton99/t2-experimental-drivers.git
+	branch = codex/oraclelinux-t2
